@@ -5,7 +5,7 @@ GNOME, en français) et qui sert ensuite à le réparer. Elle se fabrique depuis
 Windows, avec l'image officielle de Debian et quatre petits fichiers lisibles.
 
 **Pour la fabriquer :** faire lire [CONSIGNES.md](CONSIGNES.md) à son assistant,
-ou suivre ces consignes soi-même.
+ou suivre ces consignes soi-même. Une fois Debian installée : [SUITE.md](SUITE.md).
 
 | Ajouté à Debian | Rôle |
 |---|---|

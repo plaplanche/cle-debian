@@ -44,7 +44,14 @@ ls -d PROGRAMME*
 ```
 
 Elle doit répondre qu'il n'y a rien. S'il existe déjà un dossier de ce nom, ne
-l'efface pas : demande d'où il vient. Ensuite :
+l'efface pas : demande d'où il vient. Si c'est une version précédente, téléchargée
+pour être relue, la mettre de côté :
+
+```sh
+mv PROGRAMME ancien-PROGRAMME-$(date +%H%M)
+```
+
+Ensuite :
 
 ```sh
 tar xzf Téléchargements/PROGRAMME-VERSION*.gz

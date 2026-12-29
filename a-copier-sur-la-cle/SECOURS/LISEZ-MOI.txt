@@ -1,0 +1,25 @@
+CLE D'INSTALLATION ET DE SECOURS
+
+Il n'y a aucun mot de passe ici, et il ne faut jamais en ecrire.
+A garder sur papier, ailleurs que cette cle :
+  - la phrase du disque ;
+  - le mot de passe du compte qui administre l'ordinateur ;
+  - le mot de passe du BIOS, s'il y en a un.
+
+REMPLIR CE DOSSIER (une fois l'installation terminee)
+  Brancher la cle sur l'ordinateur installe, l'ouvrir dans Fichiers, puis dans
+  un terminal, en gardant les guillemets :
+    bash "/media/$USER/CLE-DEBIAN/SECOURS/remplir.sh"
+  Cela ajoute l'en-tete du disque chiffre et une fiche sur la machine.
+
+L'ORDINATEUR NE DEMARRE PLUS
+  Demarrer sur la cle et choisir la ligne 2, REPARER. Donner la phrase du
+  disque : les fichiers redeviennent lisibles. Ne jamais choisir la ligne 3 :
+  elle efface tout. Demander de l'aide avant de modifier quoi que ce soit.
+
+LA BONNE PHRASE EST REFUSEE
+  Le debut du disque est peut-etre abime. « entete-disque » permet de le
+  remettre (commande cryptsetup luksHeaderRestore). A faire avec quelqu'un qui
+  connait : sur le mauvais disque, tout est perdu.
+
+Cette cle n'est pas une sauvegarde : elle ne contient aucun document personnel.
